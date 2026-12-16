@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscar Itens</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="h3 fw-bold text-center mb-2">BUSCAR ITENS</h1>
+    <p class="subtitulo text-muted mb-4">Digite o nome do item que deseja buscar na lista</p>
+
+    <div class="linha-controle d-flex gap-2 mb-3">
+      <input type="text" id="campo-busca" class="form-control" placeholder="Buscar item...">
+    </div>
+
+    <div class="linha-controle d-flex gap-2 mb-3">
+      <input type="text" id="novo-item" class="form-control" placeholder="Digite um novo item...">
+      <button type="button" id="botao-adicionar" class="btn btn-primary">Adicionar</button>
+    </div>
+
+    <ul id="lista-itens" class="list-group mt-2"></ul>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
